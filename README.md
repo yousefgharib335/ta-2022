@@ -1,5 +1,11 @@
 # TA 2022 · Franka Panda tracking
 
+[Progress 4 report](Progress_4_Franka_Panda_Submission.pdf) ·
+[Side-by-side recording](https://github.com/yousefgharib335/selected-project/blob/main/Franka%20RL%20Project/progress%204/Franka_comparison_case_15.mp4)
+
+Appendix H (printed page 21) explains how to run the MATLAB R2022 demos.
+Appendix G shows the full project's separate 30-case evaluation replay.
+
 Download the entire repository and open its root in MATLAB. The
 [mohanna folder](mohanna) contains the trained TD3 and DDPG policies,
 custom inverse kinematics, motion planner and demo functions.
